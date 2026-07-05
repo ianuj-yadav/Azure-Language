@@ -1,0 +1,15 @@
+# Environment variables
+.env
+*.env
+.env.*
+!.env.example
+
+# Virtual environment / Dependencies
+.venv/
+venv/
+env/
+node_modules/
+
+# OS generated files
+.DS_Store
+Thumbs.db
